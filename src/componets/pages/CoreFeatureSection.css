@@ -1,0 +1,43 @@
+.core-feature-section {
+  padding: 60px 0;
+}
+
+.core-feature-box {
+  background: #fff;
+  border-radius: 12px;
+  text-align: center;
+  padding: 25px 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.core-feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.core-feature-image img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.core-feature-name h4 {
+  font-size: 1rem;
+  text-transform: capitalize;
+  color: #333;
+  margin: 0;
+}
+
+.theme-color {
+  color: #ff6f3c;
+}
+
+.title h2 {
+  font-weight: 700;
+}
+
+.delay {
+  animation-delay: 0.1s;
+}

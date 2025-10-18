@@ -1,0 +1,66 @@
+📄 En resumen:
+
+Este componente HomeSection:
+
+Muestra una sección principal del landing con íconos decorativos.
+
+Tiene una imagen central grande.
+
+Muestra características principales (Dark Mode, RTL).
+
+Incluye un título llamativo y botones para navegar al front y back end.
+
+Usa Bootstrap para la estructura y CSS personalizado para estilos visuales.
+
+
+🧠 Cómo reacciona React internamente
+
+activeTab guarda el estado actual (por ejemplo "front").
+
+Cuando haces clic en otro botón, React ejecuta setActiveTab("back").
+
+React vuelve a renderizar el componente.
+
+Como activeTab ahora es "back", el .map() usa demos.back para mostrar nuevas imágenes.
+
+La interfaz cambia sin recargar la página — eso es lo mágico de React ⚡.
+
+🪄 Resumen ultra corto
+Elemento	Función
+useState	Guarda la pestaña seleccionada
+tabs.map()	Dibuja los botones de pestañas
+demos[activeTab].map()	Dibuja las tarjetas del grupo activo
+getImagePath()	Genera la ruta correcta para cada imagen
+onClick	Cambia la pestaña activa
+
+🧾 En resumen
+Parte	Qué hace
+features	Datos de las características.
+.map()	Genera dinámicamente una tarjeta por cada item.
+feature.group	Aplica distintos estilos visuales.
+feature.delay	Controla el retardo de animación.
+imgHeader / imgFooter	Imágenes decorativas adicionales.
+feature-icon	Imágenes decorativas flotantes fuera de las tarjetas.
+title	Encabezado de toda la sección.
+
+En resumen
+Parte	Función
+section.inner-page-section	Contenedor principal de toda la sección
+container-fluid	Hace que el contenido ocupe todo el ancho
+title	Muestra subtítulo, título y texto descriptivo
+inner-page-image	Muestra una imagen o ilustración con animación
+wow fadeIn	Añade animación de aparición
+
+Resumen conceptual
+
+Este componente:
+
+Muestra una sección visual de "Características principales".
+
+Usa un array de objetos para renderizar cada característica sin repetir código.
+
+Utiliza Bootstrap para el diseño responsivo.
+
+Usa clases wow fadeIn para animaciones suaves.
+
+Cada feature tiene su imagen y nombre, centrados y organizados en una cuadrícula.

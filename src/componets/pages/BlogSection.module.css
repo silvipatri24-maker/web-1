@@ -1,0 +1,56 @@
+.blog-section {
+  padding: 80px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.title h3 {
+  color: var(--theme-color, #0da487);
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.title h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.mySwiper {
+  width: 100%;
+}
+
+.mySwiper img {
+  border-radius: 16px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  width: 100%;
+  height: auto;
+}
+
+.mySwiper img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Swiper Pagination */
+.swiper-pagination-bullet {
+  background: #0da487;
+  opacity: 0.6;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .title h2 {
+    font-size: 28px;
+  }
+
+  .blog-section {
+    padding: 60px 20px;
+  }
+}

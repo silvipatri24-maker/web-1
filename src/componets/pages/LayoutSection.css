@@ -1,0 +1,60 @@
+.layout-section {
+  padding: 60px 0;
+  background-color: white;
+  color: black;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.theme-color {
+  color: #ff6f61;
+}
+
+.nav-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-link {
+  color: #aaa;
+  border: none;
+  background: none;
+  font-weight: 600;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.nav-link.active {
+  color: #ff6f61;
+  border-bottom: 2px solid #ff6f61;
+}
+
+.layout-page-box {
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.layout-page-box:hover {
+  transform: translateY(-5px);
+}
+
+.layout-image img {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+}
+
+.layout-name {
+  display: block;
+  margin-top: 10px;
+  color: black;
+  text-decoration: none;
+}
+
+.layout-name h4 {
+  margin: 0;
+}

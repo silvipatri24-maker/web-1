@@ -1,0 +1,30 @@
+.section {
+  background: url("/public/assets/images/bg-body.png") center/cover no-repeat;
+  padding: 80px 20px;
+}
+
+.tabBtn {
+  background: green;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tabBtn:hover,
+.active {
+  border-bottom: 3px solid white;
+}
+
+.card img {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}

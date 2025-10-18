@@ -1,0 +1,99 @@
+.feature-section {
+  position: relative;
+  padding: 80px 0;
+  background-color: #111;
+  color: black;
+}
+
+.feature-icon img {
+  position: absolute;
+  width: 60px;
+  opacity: 0.2;
+}
+
+.img-1 {
+  top: 40px;
+  left: 10%;
+}
+
+.img-2 {
+  top: 100px;
+  right: 15%;
+}
+
+.img-3 {
+  bottom: 60px;
+  left: 20%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.heading-foot {
+  max-width: 700px;
+  margin: 0 auto;
+  color: black;
+}
+
+.feature-bg {
+  background: #1a1a1a;
+  border-radius: 20px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.feature-bg:hover {
+  transform: translateY(-5px);
+}
+
+.feature-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.main-img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.feature-bg:hover .main-img {
+  transform: scale(1.05);
+}
+
+.header-footer img {
+  width: 100%;
+  position: absolute;
+  left: 0;
+}
+
+.img-header {
+  top: 0;
+}
+
+.img-footer {
+  bottom: 0;
+}
+
+.feature-contain {
+  margin-top: 15px;
+}
+
+.feature-contain h6 {
+  font-size: 14px;
+  color: #ff6f61;
+}
+
+.feature-contain h3 {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.feature-contain p {
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.6;
+}
